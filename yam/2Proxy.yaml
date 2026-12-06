@@ -5,7 +5,6 @@ payload:
   - DOMAIN,speed.cloudflare.com
   - DOMAIN-KEYWORD,nvidia
   - DOMAIN-SUFFIX,bt.sb
-  - DOMAIN-KEYWORD,challenges
   - DOMAIN-KEYWORD,warframe
   - DOMAIN-KEYWORD,thunderbird
   - PROCESS-NAME,thunderbird.exe
