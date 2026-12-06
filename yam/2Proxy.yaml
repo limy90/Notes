@@ -1,9 +1,8 @@
 payload:
+  - DOMAIN-SUFFIX,trx.sd
   - DOMAIN-SUFFIX,828999.xyz
   - DOMAIN-SUFFIX,dooki.cloud
   - DOMAIN,speed.cloudflare.com
-  - DOMAIN-SUFFIX,bambs.cc
-  - DOMAIN-SUFFIX,nixore.net
   - DOMAIN-KEYWORD,nvidia
   - DOMAIN-SUFFIX,bt.sb
   - DOMAIN-KEYWORD,challenges
@@ -62,7 +61,6 @@ payload:
   - DOMAIN-KEYWORD,binance
   - DOMAIN-SUFFIX,binanceapi.com
   - DOMAIN-SUFFIX,bnbstatic.com
-
 # NAME: OKX
   - DOMAIN-SUFFIX,okex.com
   - DOMAIN-SUFFIX,okx.com
