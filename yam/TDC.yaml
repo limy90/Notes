@@ -1,4 +1,5 @@
 payload:
+  - DOMAIN-KEYWORD,challenges
   - PROCESS-NAME,Telegram.exe
   - DOMAIN-KEYWORD,telegram
   - DOMAIN-SUFFIX,t.me
