@@ -3,6 +3,7 @@ payload:
   - DOMAIN-SUFFIX,dooki.cloud
   - DOMAIN,speed.cloudflare.com
   - DOMAIN-KEYWORD,nvidia
+  - DOMAIN-SUFFIX,trx.sd
   - DOMAIN-SUFFIX,bt.sb
   - DOMAIN-KEYWORD,warframe
   - DOMAIN-KEYWORD,thunderbird
