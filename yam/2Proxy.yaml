@@ -4,6 +4,7 @@ payload:
   - DOMAIN,speed.cloudflare.com
   - DOMAIN-KEYWORD,nvidia
   - DOMAIN-SUFFIX,trx.sd
+  - DOMAIN-SUFFIX,nx,uy
   - DOMAIN-SUFFIX,bt.sb
   - DOMAIN-KEYWORD,warframe
   - DOMAIN-KEYWORD,thunderbird
