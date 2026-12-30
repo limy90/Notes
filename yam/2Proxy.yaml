@@ -18,6 +18,9 @@ payload:
   - DOMAIN-SUFFIX,iplark.com
   - DOMAIN-SUFFIX,linux.do
   - DOMAIN-SUFFIX,zorocloud.com
+  - PROCESS-NAME,HIPC.exe
+  - PROCESS-NAME,HiPCMain.exe
+  - DOMAIN-SUFFIX,api.hipcapi.com
 # NAME: Binance
   - DOMAIN-SUFFIX,binance.cc
   - DOMAIN-SUFFIX,binance.cloud
