@@ -1,6 +1,6 @@
 payload:
-  # 3rd part AI router
-  - DOMAIN-SUFFIX,cerebras.ai
+  - DOMAIN-SUFFIX,centos.hk
+  - PROCESS-NAME,Cherry Studio.exe  
 
   # OpenAI / ChatGPT
   - DOMAIN-KEYWORD,openai
