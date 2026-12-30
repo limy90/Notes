@@ -17,7 +17,6 @@ payload:
   - DOMAIN-SUFFIX,ippure.com
   - DOMAIN-SUFFIX,iplark.com
   - DOMAIN-SUFFIX,linux.do
-  - DOMAIN-SUFFIX,muyuan.do
   - PROCESS-NAME,Cherry Studio.exe  
   - DOMAIN-SUFFIX,zorocloud.com
 # NAME: Binance
